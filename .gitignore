@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.build/
+build/
+dist/
+/고침 PDF/
+*.zip
+*Setup*.exe
+desktop.ini
